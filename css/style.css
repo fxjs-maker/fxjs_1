@@ -1,0 +1,63 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f9;
+}
+
+h1, h2 {
+  font-weight: bold;
+}
+
+section {
+  padding: 20px 0;
+}
+
+section h2 {
+  color: #007bff;
+  border-bottom: 2px solid #007bff;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+footer {
+  margin-top: 40px;
+}
+
+/* Estilo para la sección descriptiva debajo del menú */
+section.texto-descriptivo {
+  background-color: #e9ecef; /* gris clarito */
+  padding: 20px;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+section.texto-descriptivo a {
+  color: #007bff; /* azul Bootstrap */
+  font-weight: bold;
+  text-decoration: none;
+}
+
+section.texto-descriptivo a:hover {
+  text-decoration: underline;
+}
+
+/* Título principal */
+.titulo-principal {
+  color: #007bff;
+  border-bottom: 2px solid #007bff;
+  display: inline-block;
+  padding-bottom: 5px;
+  font-size: 2rem; 
+}
+
+/* Subtítulos más pequeños */
+.subtitulo {
+  color: #555;           
+  font-size: 1.25rem;    
+  margin-top: 30px;     
+  margin-bottom: 15px;   
+  border-bottom: 1px solid #ccc; 
+  display: inline-block;
+  padding-bottom: 3px;
+}
+
