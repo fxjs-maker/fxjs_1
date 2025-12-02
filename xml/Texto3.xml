@@ -1,0 +1,129 @@
+<?xml version='1.0' encoding='UTF-8' ?><!--
+Created by Alight Motion (http://alightmotion.com)
+Exported: 2025-10-04 07:59 PM
+5.0.161.106019 (106019)
+d914fff (30 ago. 2023 8:36:06 a. m.)
+-->
+<scene title="Texto3" width="1080" height="1080" exportWidth="1080" exportHeight="1080" precompose="dynamicResolution" bgcolor="#ff000000" totalTime="3232" fps="30" modifiedTime="1759629595841" amver="106019" ffver="106" am="com.alightcreative.fivezeroonehundredsixtyone/5.0.161.106019" amplatform="android" retime="freeze" retimeAdaptFPS="false">
+  <media uri="content://media/external/images/media/128651" type="image/jpeg" duration="0" orientation="0" infoUpdated="1759629528879" width="0" height="0" />
+  <shape id="10334458" label="images (15).jpeg" startTime="0" endTime="3232" fillType="media" fillImage="content://media/external/images/media/128651" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="540.000000,540.000000,0.000000" />
+      <scale value="1.002786,1.002786" />
+    </transform>
+    <property name="size" type="vec2" value="538.500000,720.000000" />
+  </shape>
+  <embedScene id="10334457" label="Group 4" startTime="0" endTime="3215" fillType="intrinsic" outTime="3215" mediaFillMode="fill">
+    <transform>
+      <location value="322.310486,295.380859,0.000000" />
+      <pivot value="216.326782,352.994568" />
+    </transform>
+    <fillColor value="#ff000000" />
+    <scene title="" width="1080" height="1080" exportWidth="1080" exportHeight="1080" precompose="dynamicResolution" bgcolor="#00000000" totalTime="3215" fps="60" modifiedTime="0" amver="106019" ffver="106" am="com.alightcreative.fivezeroonehundredsixtyone/5.0.161.106019" amplatform="android" retime="off" retimeAdaptFPS="false">
+      <text id="6386545" label="CURVED TEXT Copy 2" startTime="0" endTime="2049" fillType="color" mediaFillMode="fill" size="18.000000" font="imported?name=Arial Bold.ttf" wrapWidth="512" align="center">
+        <transform>
+          <location value="745.951782,892.994568,0.000000" />
+          <scale value="1.220703,1.220703" />
+        </transform>
+        <effect id="com.alightcreative.effects.wipe2" locallyApplied="false">
+          <property name="start" type="float" value="0.000000" />
+          <property name="end" type="float">
+            <kf t="0.816484" v="1.000000" e="cubicBezier 0.2261194 0.21497327 0.41965175 0.7532085" />
+            <kf t="0.000000" v="-0.500000" />
+          </property>
+          <property name="angle" type="float" value="343.500000" />
+          <property name="feather" type="float" value="74.000000" />
+        </effect>
+        <effect id="com.alightcreative.effects.fade" locallyApplied="false">
+          <property name="inTime" type="float" value="0.500000" />
+          <property name="outTime" type="float" value="0.000000" />
+        </effect>
+        <effect id="com.alightcreative.effects.transform" locallyApplied="false">
+          <property name="scale" type="float">
+            <kf t="0.000000" v="1.000000" />
+            <kf t="2.352380" v="1.380000" />
+          </property>
+          <property name="angle" type="float" value="0.000000" />
+          <property name="maskToLayer" type="bool" value="false" />
+          <property name="alpha" type="float" value="1.000000" />
+          <property name="fill" type="float" value="0.000000" />
+          <property name="sample" type="int" value="1" />
+        </effect>
+        <effect id="com.alightcreative.effects.wipe2" locallyApplied="false">
+          <property name="start" type="float" value="0.000000" />
+          <property name="end" type="float">
+            <kf t="0.727672" v="1.000000" />
+            <kf t="1.000000" v="0.025000" e="cubicBezier 0.38 0.0 0.21 0.98" />
+          </property>
+          <property name="angle" type="float" value="90.000000" />
+          <property name="feather" type="float" value="1.000000" />
+        </effect>
+        <shadow direction="outside" enabled="false">
+          <opacity value="0.430000" />
+          <size value="53.000000" />
+          <offset value="0.000000,0.000000" />
+        </shadow>
+        <content>LINE SWIPE</content>
+      </text>
+      <text id="6386547" label="CURVED TEXT Copy 3" startTime="1516" endTime="3215" fillType="color" mediaFillMode="fill" size="18.000000" font="imported?name=Arial Bold.ttf" wrapWidth="512" align="center">
+        <transform>
+          <location value="745.951782,892.994568,0.000000" />
+          <scale value="1.220703,1.220703" />
+        </transform>
+        <effect id="com.alightcreative.effects.wipe2" locallyApplied="false">
+          <property name="start" type="float">
+            <kf t="0.352588" v="0.000000" />
+            <kf t="1.025115" v="1.500000" />
+          </property>
+          <property name="end" type="float" value="1.000000" />
+          <property name="angle" type="float" value="343.500000" />
+          <property name="feather" type="float" value="74.000000" />
+        </effect>
+        <effect id="com.alightcreative.effects.fade" locallyApplied="false">
+          <property name="inTime" type="float" value="0.000000" />
+          <property name="outTime" type="float" value="1.000000" />
+        </effect>
+        <effect id="com.alightcreative.effects.transform" locallyApplied="false">
+          <property name="scale" type="float">
+            <kf t="0.000000" v="1.000000" />
+            <kf t="2.374533" v="1.380000" />
+          </property>
+          <property name="angle" type="float" value="0.000000" />
+          <property name="maskToLayer" type="bool" value="false" />
+          <property name="alpha" type="float" value="1.000000" />
+          <property name="fill" type="float" value="0.000000" />
+          <property name="sample" type="int" value="1" />
+        </effect>
+        <effect id="com.alightcreative.effects.wipe2" locallyApplied="false">
+          <property name="start" type="float">
+            <kf t="0.318423" v="0.000000" e="cubicBezier 0.38 0.0 0.21 0.98" />
+            <kf t="0.000000" v="0.987000" />
+          </property>
+          <property name="end" type="float" value="1.000000" />
+          <property name="angle" type="float" value="90.000000" />
+          <property name="feather" type="float" value="1.000000" />
+        </effect>
+        <shadow direction="outside" enabled="false">
+          <opacity value="0.430000" />
+          <size value="53.000000" />
+          <offset value="0.000000,0.000000" />
+        </shadow>
+        <content>YOUR TEXT</content>
+      </text>
+      <shape id="6386546" label="Rectangle 1" startTime="550" endTime="2799" fillType="color" mediaFillMode="fill" s=".rect">
+        <transform>
+          <location>
+            <kf t="0.425967" v="745.951782,934.226013,0.000000" />
+            <kf t="0.662961" v="745.951782,851.763123,0.000000" e="cubicBezier 0.3773632 0.0 0.20572138 0.9762032" />
+          </location>
+        </transform>
+        <property name="size" type="vec2">
+          <kf t="0.000000" v="0.000000,4.000000" />
+          <kf t="0.411294" v="246.000000,4.000000" e="cubicBezier 0.38333333 0.0 0.3062189 1.0" />
+          <kf t="0.678079" v="246.000000,4.000000" />
+          <kf t="0.996443" v="0.000000,4.000000" e="cubicBezier 0.3375622 0.0 0.4415423 0.865508" />
+        </property>
+      </shape>
+    </scene>
+  </embedScene>
+</scene>

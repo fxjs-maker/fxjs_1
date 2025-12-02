@@ -1,0 +1,354 @@
+<?xml version='1.0' encoding='UTF-8' ?><!--
+Created by Alight Motion (http://alightmotion.com)
+Exported: 2025-10-04 08:58 PM
+5.0.161.106019 (106019)
+d914fff (30 ago. 2023 8:36:06 a. m.)
+-->
+<scene title="crt effect" width="1440" height="1440" exportWidth="1440" exportHeight="1440" precompose="dynamicResolution" bgcolor="#ffd8d8d8" totalTime="5207" fps="24" modifiedTime="1759633119684" amver="106019" ffver="106" am="com.alightcreative.fivezeroonehundredsixtyone/5.0.161.106019" amplatform="android" retime="freeze" retimeAdaptFPS="false">
+  <media uri="content://media/external/images/media/148455" type="image/png" duration="0" orientation="0" infoUpdated="1759631694257" width="0" height="0" />
+  <bookmark t="5187" />
+  <bookmark t="20" />
+  <bookmark t="1520" />
+  <bookmark t="1562" />
+  <shape id="10334459" label="oEuOd1LA4Sb9OBg8BAsVEIi2kZiCk12AEryAP~tplv-tej9nj120t-text-logo_QHIxY2tncmltcXM=_q75.jpeg" startTime="0" endTime="5207" fillType="media" fillImage="content://media/external/images/media/148455" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="720.000000,720.000000,0.000000" />
+    </transform>
+    <property name="size" type="vec2" value="720.000000,720.000000" />
+  </shape>
+  <shape id="10221458" startTime="1541" endTime="5206" fillType="color" blending="soft-overlay" mediaFillMode="fill" s=".rect">
+    <transform lockAspectRatio="false">
+      <location value="720.000000,720.000000,0.000000" />
+      <scale value="7.200001,7.200001" />
+      <opacity value="0.384766" />
+    </transform>
+    <effect id="com.alightcreative.effects.lift" locallyApplied="true">
+      <property name="fill" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.blink2" locallyApplied="true">
+      <property name="freq" type="float" value="13.000000" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="1" startTime="1541" endTime="5206" fillType="color" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="720.000000,720.000000,0.000000" />
+      <scale value="7.200000,7.200000" />
+    </transform>
+    <fillColor value="#ff888888" />
+    <effect id="com.alightcreative.effects.lift" locallyApplied="true">
+      <property name="fill" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.brightcont2" locallyApplied="true">
+      <property name="brightness" type="float" value="0.030000" />
+      <property name="contrast" type="float" value="0.550000" />
+    </effect>
+    <effect id="com.alightcreative.effects.softglow" locallyApplied="true">
+      <property name="strength" type="float" value="2.000000" />
+      <property name="brightness" type="float" value="0.210000" />
+      <property name="contrast" type="float" value="0.200000" />
+      <property name="highlights" type="float" value="0.500000" />
+      <property name="color" type="color" value="#ffff5566" />
+      <property name="blend" type="float" value="0.000000" />
+      <property name="alpha" type="float" value="1.000000" />
+      <property name="outsideAlpha" type="float" value="0.000000" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="10221511" startTime="1541" endTime="5206" fillType="color" mediaFillMode="fill" s=".rect">
+    <transform lockAspectRatio="false">
+      <location value="720.000000,720.000000,0.000000" />
+      <scale value="7.200001,7.200001" />
+      <opacity value="0.644531" />
+    </transform>
+    <effect id="com.alightcreative.effects.lift" locallyApplied="true">
+      <property name="fill" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.stripes" locallyApplied="true">
+      <property name="amount" type="float" value="27.200001" />
+      <property name="width" type="float" value="0.500000" />
+      <property name="angle" type="float" value="45.000000" />
+      <property name="phase" type="float" value="0.000000" />
+      <property name="color" type="color" value="#ff000000" />
+      <property name="punchout" type="bool" value="false" />
+      <property name="smoothing" type="float" value="0.010000" />
+      <property name="screenSpace" type="bool" value="false" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="10221430" startTime="1541" endTime="5206" fillType="color" blending="linear-light" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="720.000000,720.000000,0.000000" />
+      <scale value="7.200000,7.200000" />
+    </transform>
+    <fillColor value="#ff888888" />
+    <effect id="com.alightcreative.effects.stripes" hidden="true" locallyApplied="true">
+      <property name="amount" type="float" value="20.600000" />
+      <property name="width" type="float" value="0.550000" />
+      <property name="angle" type="float" value="90.000000" />
+      <property name="phase" type="float" value="0.000000" />
+      <property name="color" type="color" value="#ff2d1ef6" />
+      <property name="punchout" type="bool" value="true" />
+      <property name="smoothing" type="float" value="0.116000" />
+      <property name="screenSpace" type="bool" value="false" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="10221432" startTime="1541" endTime="5206" fillType="color" blending="linear-light" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="720.000000,720.000000,0.000000" />
+      <scale value="7.200000,7.200000" />
+    </transform>
+    <fillColor value="#ff888888" />
+    <effect id="com.alightcreative.effects.stripes" hidden="true" locallyApplied="true">
+      <property name="amount" type="float" value="20.000000" />
+      <property name="width" type="float" value="0.500000" />
+      <property name="angle" type="float" value="89.500000" />
+      <property name="phase" type="float" value="0.000000" />
+      <property name="color" type="color" value="#ff2d1ef6" />
+      <property name="punchout" type="bool" value="true" />
+      <property name="smoothing" type="float" value="0.214000" />
+      <property name="screenSpace" type="bool" value="false" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="10221431" startTime="1541" endTime="5206" fillType="color" blending="color-dodge" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="720.000000,720.000000,0.000000" />
+      <scale value="7.200000,7.200000" />
+      <opacity value="0.400391" />
+    </transform>
+    <fillColor value="#ff444444" />
+    <effect id="com.alightcreative.effects.stripes" hidden="true" locallyApplied="true">
+      <property name="amount" type="float" value="20.600000" />
+      <property name="width" type="float" value="0.550000" />
+      <property name="angle" type="float" value="90.000000" />
+      <property name="phase" type="float" value="0.000000" />
+      <property name="color" type="color" value="#ff2d1ef6" />
+      <property name="punchout" type="bool" value="true" />
+      <property name="smoothing" type="float" value="0.116000" />
+      <property name="screenSpace" type="bool" value="false" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="10221450" startTime="1541" endTime="5206" fillType="color" blending="color-dodge" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="720.000000,720.000000,0.000000" />
+      <scale value="7.200000,7.200000" />
+      <opacity value="0.562500" />
+    </transform>
+    <fillColor value="#ffbebebe" />
+    <effect id="com.alightcreative.effects.stripes" locallyApplied="true">
+      <property name="amount" type="float" value="20.600000" />
+      <property name="width" type="float" value="0.550000" />
+      <property name="angle" type="float" value="90.000000" />
+      <property name="phase" type="float">
+        <kf t="0.005457" v="0.000000" />
+        <kf t="0.983356" v="2.480000" />
+      </property>
+      <property name="color" type="color" value="#ff2d1ef6" />
+      <property name="punchout" type="bool" value="true" />
+      <property name="smoothing" type="float" value="0.116000" />
+      <property name="screenSpace" type="bool" value="false" />
+    </effect>
+    <effect id="com.alightcreative.effects.gaussianblur" locallyApplied="true">
+      <property name="strength" type="float" value="0.000000" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="10221435" startTime="1541" endTime="5206" fillType="color" blending="overlay" mediaFillMode="fill" s=".rect">
+    <transform lockAspectRatio="false">
+      <location value="713.688965,1549.188477,0.000000" />
+      <scale value="7.801354,7.801354" />
+      <opacity value="0.224609" />
+    </transform>
+    <effect id="com.alightcreative.effects.stripes" locallyApplied="true">
+      <property name="amount" type="float" value="20.600000" />
+      <property name="width" type="float" value="0.550000" />
+      <property name="angle" type="float" value="90.000000" />
+      <property name="phase" type="float">
+        <kf t="0.005457" v="0.000000" />
+        <kf t="0.983356" v="1.630000" />
+      </property>
+      <property name="color" type="color" value="#ff2d1ef6" />
+      <property name="punchout" type="bool" value="true" />
+      <property name="smoothing" type="float" value="0.116000" />
+      <property name="screenSpace" type="bool" value="false" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="10221505" startTime="1541" endTime="5207" fillType="color" blending="soft-overlay" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="720.000000,720.000000,0.000000" />
+      <scale value="7.200000,7.200000" />
+      <opacity value="0.169922" />
+    </transform>
+    <fillColor value="#ff000000" />
+    <effect id="com.alightcreative.effects.wipe2" locallyApplied="true">
+      <property name="start" type="float" value="0.000000" />
+      <property name="end" type="float" value="0.500000" />
+      <property name="angle" type="float" value="90.000000" />
+      <property name="feather" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.blink2" locallyApplied="true">
+      <property name="freq" type="float" value="13.000000" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="10221459" startTime="1541" endTime="5206" fillType="color" blending="overlay" mediaFillMode="fill" s=".rect">
+    <transform lockAspectRatio="false">
+      <location value="1192.868652,-395.342773,0.000000" />
+      <scale value="7.801354,7.801354" />
+      <opacity value="0.132813" />
+    </transform>
+    <effect id="com.alightcreative.effects.stripes" locallyApplied="true">
+      <property name="amount" type="float" value="20.600000" />
+      <property name="width" type="float" value="0.550000" />
+      <property name="angle" type="float" value="90.000000" />
+      <property name="phase" type="float">
+        <kf t="0.005457" v="0.000000" />
+        <kf t="0.983356" v="1.620000" />
+      </property>
+      <property name="color" type="color" value="#ff2d1ef6" />
+      <property name="punchout" type="bool" value="true" />
+      <property name="smoothing" type="float" value="0.116000" />
+      <property name="screenSpace" type="bool" value="false" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="10221451" startTime="1541" endTime="5206" fillType="color" mediaFillMode="fill" s=".rect">
+    <transform lockAspectRatio="false">
+      <location value="720.000000,720.000000,0.000000" />
+      <scale value="7.200000,7.199999" />
+    </transform>
+    <effect id="com.alightcreative.effects.lift" locallyApplied="true">
+      <property name="fill" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.exposure" locallyApplied="true">
+      <property name="exposure" type="float" value="0.000000" />
+      <property name="gamma" type="float" value="0.530000" />
+      <property name="offset" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.gaussianblur" locallyApplied="true">
+      <property name="strength" type="float" value="0.010000" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="10221454" startTime="1541" endTime="5206" fillType="color" blending="soft-overlay" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="720.000000,720.000000,0.000000" />
+      <scale value="7.200000,7.200000" />
+    </transform>
+    <fillColor value="#ffbebebe" />
+    <effect id="com.alightcreative.effects.stripes" locallyApplied="true">
+      <property name="amount" type="float" value="20.600000" />
+      <property name="width" type="float" value="0.550000" />
+      <property name="angle" type="float" value="90.000000" />
+      <property name="phase" type="float" value="0.000000" />
+      <property name="color" type="color" value="#ff2d1ef6" />
+      <property name="punchout" type="bool" value="true" />
+      <property name="smoothing" type="float" value="0.116000" />
+      <property name="screenSpace" type="bool" value="false" />
+    </effect>
+    <effect id="com.alightcreative.effects.dblur" locallyApplied="true">
+      <property name="strength" type="float" value="1.000000" />
+      <property name="angle" type="float" value="90.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.blink2" locallyApplied="true">
+      <property name="freq" type="float" value="13.000000" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="10221456" startTime="1541" endTime="5206" fillType="color" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="720.000000,720.000000,0.000000" />
+      <scale value="7.200000,7.200000" />
+    </transform>
+    <fillColor value="#ffbebebe" />
+    <effect id="com.alightcreative.effects.lift" locallyApplied="true">
+      <property name="fill" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.dblur" locallyApplied="true">
+      <property name="strength" type="float" value="0.010000" />
+      <property name="angle" type="float" value="90.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.gaussianblur" locallyApplied="true">
+      <property name="strength" type="float" value="0.015000" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="10221460" startTime="1541" endTime="5206" fillType="color" mediaFillMode="fill" s=".rect">
+    <transform lockAspectRatio="false">
+      <location value="720.000000,720.000000,0.000000" />
+      <scale value="7.200001,7.200001" />
+    </transform>
+    <effect id="com.alightcreative.effects.lift" locallyApplied="true">
+      <property name="fill" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.gaussianblur" locallyApplied="true">
+      <property name="strength" type="float" value="0.020000" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="10221504" startTime="1541" endTime="5206" fillType="color" blending="soft-light" mediaFillMode="fill" s=".rect">
+    <transform lockAspectRatio="false">
+      <location value="720.000000,720.000000,0.000000" />
+      <scale value="7.200001,7.200001" />
+    </transform>
+    <effect id="com.alightcreative.effects.lift" locallyApplied="true">
+      <property name="fill" type="float" value="0.000000" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="10221507" startTime="1541" endTime="5206" fillType="color" blending="screen" mediaFillMode="fill" s=".rect">
+    <transform lockAspectRatio="false">
+      <location value="720.000000,720.000000,0.000000" />
+      <scale value="7.200001,7.200001" />
+      <opacity value="0.640625" />
+    </transform>
+    <effect id="com.alightcreative.effects.lift" locallyApplied="true">
+      <property name="fill" type="float" value="0.000000" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="10221515" startTime="1541" endTime="5206" fillType="color" mediaFillMode="fill" s=".rect">
+    <transform lockAspectRatio="false">
+      <location value="720.000000,720.000000,0.000000" />
+      <scale value="7.200001,7.200001" />
+    </transform>
+    <effect id="com.alightcreative.effects.lift" locallyApplied="true">
+      <property name="fill" type="float" value="0.000000" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="10221509" label="Rectangle 2" startTime="1500" endTime="1542" fillType="color" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="720.000000,720.000000,0.000000" />
+      <scale value="7.200000,7.200000" />
+      <opacity value="0.667969" />
+    </transform>
+    <fillColor value="#ff000000" />
+    <effect id="com.alightcreative.effects.wipe2" locallyApplied="true">
+      <property name="start" type="float" value="0.000000" />
+      <property name="end" type="float" value="0.500000" />
+      <property name="angle" type="float" value="90.000000" />
+      <property name="feather" type="float" value="0.000000" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="10221510" label="Rectangle 2" startTime="1541" endTime="1583" fillType="color" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="720.000000,720.000000,0.000000" />
+      <scale value="7.200000,7.200000" />
+      <opacity value="0.794922" />
+    </transform>
+    <fillColor value="#ff000000" />
+    <effect id="com.alightcreative.effects.wipe2" locallyApplied="true">
+      <property name="start" type="float" value="0.000000" />
+      <property name="end" type="float" value="0.500000" />
+      <property name="angle" type="float" value="270.000000" />
+      <property name="feather" type="float" value="0.000000" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+</scene>

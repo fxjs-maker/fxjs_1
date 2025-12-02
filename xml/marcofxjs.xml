@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='UTF-8' ?><!--
+Created by Alight Motion (http://alightmotion.com)
+Exported: 2025-10-04 08:37 PM
+5.0.161.106019 (106019)
+d914fff (30 ago. 2023 8:36:06 a. m.)
+-->
+<scene title="marco FXJS " width="1080" height="1080" exportWidth="1080" exportHeight="1080" precompose="dynamicResolution" bgcolor="#ff000000" totalTime="2032" fps="30" modifiedTime="1759631838295" amver="106019" ffver="106" am="com.alightcreative.fivezeroonehundredsixtyone/5.0.161.106019" amplatform="android" retime="freeze" retimeAdaptFPS="false">
+  <media uri="content://media/external/images/media/148678" type="image/jpeg" duration="0" orientation="0" infoUpdated="1759631818747" width="0" height="0" />
+  <shape id="10254208" label="channels4_profile.jpg" startTime="0" endTime="2032" fillType="media" fillImage="content://media/external/images/media/148678" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="540.000000,540.000000,0.000000" />
+      <scale value="0.949074,0.949074" />
+    </transform>
+    <effect id="com.alightcreative.effects.tile" locallyApplied="true">
+      <property name="scale" type="float" value="1.000000" />
+      <property name="phase" type="float" value="0.000000" />
+      <property name="mirror" type="bool" value="true" />
+      <property name="vertoffs" type="bool" value="false" />
+      <property name="angle" type="float" value="0.000000" />
+    </effect>
+    <property name="size" type="vec2" value="540.000000,540.000000" />
+  </shape>
+  <shape id="10254209" label="channels4_profile.jpg Copy" startTime="0" endTime="2032" fillType="media" fillImage="content://media/external/images/media/148678" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="540.000000,540.000000,0.000000" />
+      <scale value="0.949074,0.949074" />
+    </transform>
+    <property name="size" type="vec2" value="540.000000,540.000000" />
+  </shape>
+  <shape id="10254210" label="Rectángulo 1" startTime="0" endTime="2032" fillType="none" blending="diff" mediaFillMode="fill">
+    <transform>
+      <location value="540.000000,540.000000,0.000000" />
+      <scale value="5.125000,5.125000" />
+    </transform>
+    <fillColor value="#ff995a9d" />
+    <path-stroke direction="centered" end-size="1.500000">
+      <color value="#ffffffff" />
+      <size value="3.000000" />
+    </path-stroke>
+    <path d="M -58.546623 100.0L -58.546623 100.0L -100.0 100.0L -100.0 -100.0L 100.0 -100.0L 100.0 100.0L 54.93982 100.0L 54.93982 100.0L -58.546623 100.0" />
+  </shape>
+  <text id="10254212" startTime="0" endTime="2032" fillType="color" blending="diff" mediaFillMode="fill" size="10.000000" font="imported?name=Arial-bold.ttf" wrapWidth="947" align="center">
+    <transform>
+      <location value="540.000000,1051.942139,0.000000" />
+    </transform>
+    <content>© 2025 FXJS COPYRIGHT RESERVED </content>
+  </text>
+</scene>

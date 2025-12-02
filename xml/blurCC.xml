@@ -1,0 +1,268 @@
+<?xml version='1.0' encoding='UTF-8' ?><!--
+Created by Alight Motion (http://alightmotion.com)
+Exported: 2025-10-04 12:24 AM
+5.0.161.106019 (106019)
+d914fff (30 ago. 2023 8:36:06 a. m.)
+-->
+<scene title="blurCC" width="1080" height="1080" exportWidth="1080" exportHeight="1080" precompose="dynamicResolution" bgcolor="#ff000000" totalTime="1032" fps="30" modifiedTime="1759559086987" amver="106019" ffver="106" am="com.alightcreative.fivezeroonehundredsixtyone/5.0.161.106019" amplatform="android" retime="freeze" retimeAdaptFPS="false">
+  <media uri="content://media/external/images/media/148461" type="image/jpeg" duration="0" orientation="0" infoUpdated="1759558971328" width="0" height="0" />
+  <shape id="10334441" label="TylerDurden.jpg" startTime="0" endTime="1032" fillType="media" fillImage="content://media/external/images/media/148461" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="540.000000,684.000000,0.000000" />
+      <scale value="1.251448,1.251449" />
+    </transform>
+    <property name="size" type="vec2" value="431.500000,540.000000" />
+  </shape>
+  <shape id="10334442" startTime="0" endTime="1015" fillType="color" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="532.413635,671.382568,0.000000" />
+      <scale value="5.585992,6.982490" />
+    </transform>
+    <fillColor value="#ffa4658c" />
+    <effect id="com.alightcreative.effects.lift" locallyApplied="false">
+      <property name="fill" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.unsharpmask" locallyApplied="false">
+      <property name="strength" type="float" value="0.350000" />
+      <property name="amount" type="float" value="0.250000" />
+      <property name="threshold" type="float" value="0.500000" />
+      <property name="showMask" type="bool" value="false" />
+    </effect>
+    <effect id="com.alightcreative.effects.sharpen" locallyApplied="false">
+      <property name="strength" type="float" value="1.000000" />
+      <property name="radius" type="float" value="1.000000" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="10334443" startTime="0" endTime="1015" fillType="color" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="532.413635,671.382568,0.000000" />
+      <scale value="5.585992,6.982490" />
+      <opacity value="0.601563" />
+    </transform>
+    <fillColor value="#fff8b76b" />
+    <effect id="com.alightcreative.effects.lift" locallyApplied="false">
+      <property name="fill" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.lightglow" locallyApplied="false">
+      <property name="strength" type="float" value="0.250000" />
+      <property name="threshold" type="float" value="0.400000" />
+      <property name="intensity" type="float" value="0.800000" />
+      <property name="color" type="color" value="#ff00ffff" />
+      <property name="blend" type="float" value="0.000000" />
+      <property name="halo" type="float" value="0.000000" />
+      <property name="alpha" type="float" value="1.000000" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <embedScene id="10334444" startTime="0" endTime="1015" fillType="intrinsic" inTime="6566" outTime="7581" mediaFillMode="stretch">
+    <transform>
+      <location value="1091.012939,1369.631592,0.000000" />
+      <scale value="1.034443,1.293054" />
+    </transform>
+    <fillColor value="#ff000000" />
+    <effect id="com.alightcreative.effects.lift" locallyApplied="false">
+      <property name="fill" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.gaussianblur" locallyApplied="false">
+      <property name="strength" type="float" value="0.060000" />
+    </effect>
+    <scene title="" width="2160" height="2160" exportWidth="2160" exportHeight="2160" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2015" fps="60" modifiedTime="0" amver="106019" ffver="106" am="com.alightcreative.fivezeroonehundredsixtyone/5.0.161.106019" amplatform="android" retime="off" retimeAdaptFPS="false">
+      <shape id="6293564" label="Rectangle 2" startTime="0" endTime="2015" fillType="color" mediaFillMode="stretch" s=".rect">
+        <transform>
+          <location value="1080.000000,1080.000000,0.000000" />
+          <scale value="10.800000,10.800000" />
+        </transform>
+        <fillColor value="#ff5675d8" />
+        <property name="size" type="vec2" value="100.000000,100.000000" />
+      </shape>
+      <shape id="6293565" label="Circle 1" startTime="0" endTime="2015" fillType="color" blending="exclude" mediaFillMode="stretch" s=".circle">
+        <transform>
+          <location value="1080.000000,1080.000000,0.000000" />
+          <scale value="10.800000,10.800000" />
+        </transform>
+        <fillColor value="#fff1c641" />
+        <effect id="com.alightcreative.effects.gaussianblur" locallyApplied="false">
+          <property name="strength" type="float" value="1.500000" />
+        </effect>
+        <property name="size" type="vec2" value="76.000000,100.000000" />
+      </shape>
+    </scene>
+  </embedScene>
+  <shape id="10334445" startTime="0" endTime="1015" fillType="color" mediaFillMode="stretch" s=".rect">
+    <transform>
+      <location value="532.413635,671.382568,0.000000" />
+      <scale value="5.585992,6.982490" />
+    </transform>
+    <fillColor value="#ff76a0a7" />
+    <effect id="com.alightcreative.effects.lift" locallyApplied="false">
+      <property name="fill" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.channelmap" locallyApplied="false">
+      <property name="blue" type="int" value="1" />
+      <property name="red" type="int" value="0" />
+      <property name="green" type="int" value="1" />
+      <property name="alpha" type="int" value="3" />
+    </effect>
+    <effect id="com.alightcreative.effects.exposure" locallyApplied="false">
+      <property name="gamma" type="float" value="0.580000" />
+      <property name="offset" type="float" value="0.040000" />
+      <property name="exposure" type="float" value="-0.200000" />
+    </effect>
+    <effect id="com.alightcreative.effects.channelmap" locallyApplied="false">
+      <property name="blue" type="int" value="1" />
+      <property name="green" type="int" value="4" />
+      <property name="red" type="int" value="0" />
+      <property name="alpha" type="int" value="3" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="10334446" startTime="0" endTime="1015" fillType="color" blending="screen" mediaFillMode="stretch" s=".rect">
+    <transform>
+      <location value="532.413635,671.382568,0.000000" />
+      <scale value="5.585992,6.982490" />
+      <opacity value="0.300000" />
+    </transform>
+    <fillColor value="#ffc0f4d9" />
+    <effect id="com.alightcreative.effects.lift" locallyApplied="false">
+      <property name="fill" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.brightcont2" locallyApplied="false">
+      <property name="brightness" type="float" value="-0.640000" />
+      <property name="contrast" type="float" value="3.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.gaussianblur" locallyApplied="false">
+      <property name="strength" type="float" value="1.500000" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="10334447" startTime="0" endTime="1032" fillType="color" blending="screen" mediaFillMode="stretch" s=".rect">
+    <transform>
+      <location value="1091.012939,1369.631592,0.000000" />
+      <scale value="11.171985,13.964979" />
+      <opacity value="0.400391" />
+    </transform>
+    <fillColor value="#ffc0f4d9" />
+    <effect id="com.alightcreative.effects.lift" locallyApplied="false">
+      <property name="fill" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.brightcont2" locallyApplied="false">
+      <property name="brightness" type="float" value="-0.640000" />
+      <property name="contrast" type="float" value="3.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.gaussianblur" locallyApplied="false">
+      <property name="strength" type="float" value="0.500000" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="10334448" startTime="0" endTime="1015" fillType="color" mediaFillMode="stretch" s=".rect">
+    <transform>
+      <location value="1091.012939,1369.631592,0.000000" />
+      <scale value="11.171985,13.964979" />
+    </transform>
+    <fillColor value="#ffd3644d" />
+    <effect id="com.alightcreative.effects.lift" locallyApplied="false">
+      <property name="fill" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.highlightshadow" locallyApplied="false">
+      <property name="highlights" type="float" value="1.320000" />
+      <property name="shadows" type="float" value="0.930000" />
+    </effect>
+    <effect id="com.alightcreative.effects.brightcont2" locallyApplied="false">
+      <property name="brightness" type="float" value="0.040000" />
+      <property name="contrast" type="float" value="0.070000" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="10334449" startTime="0" endTime="1015" fillType="gradient" mediaFillMode="stretch" s=".rect">
+    <transform>
+      <location value="532.413635,671.382568,0.000000" />
+      <scale value="5.585992,6.982490" />
+    </transform>
+    <fillColor value="#ff76a0a7" />
+    <gradient type="radial" startColor="#00000000" endColor="#ffffffff" start="0.507615,0.490142" end="1.000000,1.000000" />
+    <effect id="com.alightcreative.effects.lift" locallyApplied="false">
+      <property name="fill" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.chromaticzoomblur" locallyApplied="false">
+      <property name="strength" type="float" value="0.030000" />
+      <property name="adaptive" type="bool" value="true" />
+    </effect>
+    <effect id="com.alightcreative.effects.transform" locallyApplied="false">
+      <property name="scale" type="float" value="1.010000" />
+      <property name="angle" type="float" value="0.000000" />
+      <property name="maskToLayer" type="bool" value="false" />
+      <property name="alpha" type="float" value="1.000000" />
+      <property name="fill" type="float" value="0.000000" />
+      <property name="sample" type="int" value="1" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <embedScene id="10334450" startTime="0" endTime="1015" fillType="intrinsic" inTime="6566" outTime="7581" mediaFillMode="stretch">
+    <transform>
+      <location value="532.413635,671.382568,0.000000" />
+      <scale value="0.517222,0.646527" />
+    </transform>
+    <fillColor value="#ff000000" />
+    <effect id="com.alightcreative.effects.lift" locallyApplied="false">
+      <property name="fill" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.gaussianblur" locallyApplied="false">
+      <property name="strength" type="float" value="0.060000" />
+    </effect>
+    <scene title="" width="2160" height="2160" exportWidth="2160" exportHeight="2160" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2015" fps="60" modifiedTime="0" amver="106019" ffver="106" am="com.alightcreative.fivezeroonehundredsixtyone/5.0.161.106019" amplatform="android" retime="off" retimeAdaptFPS="false">
+      <shape id="6293564" label="Rectangle 2" startTime="0" endTime="2015" fillType="color" mediaFillMode="stretch" s=".rect">
+        <transform>
+          <location value="1080.000000,1080.000000,0.000000" />
+          <scale value="10.800000,10.800000" />
+        </transform>
+        <fillColor value="#ff5675d8" />
+        <property name="size" type="vec2" value="100.000000,100.000000" />
+      </shape>
+      <shape id="6293565" label="Circle 1" startTime="0" endTime="2015" fillType="color" blending="exclude" mediaFillMode="stretch" s=".circle">
+        <transform>
+          <location value="1080.000000,1080.000000,0.000000" />
+          <scale value="10.800000,10.800000" />
+        </transform>
+        <fillColor value="#fff1c641" />
+        <effect id="com.alightcreative.effects.gaussianblur" locallyApplied="false">
+          <property name="strength" type="float" value="1.500000" />
+        </effect>
+        <property name="size" type="vec2" value="76.000000,100.000000" />
+      </shape>
+    </scene>
+  </embedScene>
+  <shape id="10334451" startTime="0" endTime="1015" fillType="color" blending="screen" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="532.413635,671.382568,0.000000" />
+      <scale value="5.585992,6.982490" />
+      <opacity value="0.693359" />
+    </transform>
+    <fillColor value="#ffe6c844" />
+    <effect id="com.alightcreative.effects.lift" locallyApplied="false">
+      <property name="fill" type="float" value="0.000000" />
+    </effect>
+    <effect id="com.alightcreative.effects.threshold" locallyApplied="false">
+      <property name="threshold" type="float" value="0.700000" />
+      <property name="feather" type="float" value="0.400000" />
+      <property name="invert" type="bool" value="false" />
+      <property name="blendMode" type="int" value="1" />
+    </effect>
+    <effect id="com.alightcreative.spectralmap" locallyApplied="false">
+      <property name="phase" type="float" value="0.000000" />
+      <property name="repeat" type="float" value="1.000000" />
+      <property name="alpha" type="float" value="1.000000" />
+      <property name="squeeze" type="float" value="0.000000" />
+      <property name="saturation" type="float" value="1.000000" />
+      <property name="redColor" type="color" value="#ffffffff" />
+      <property name="greenColor" type="color" value="#ff000000" />
+      <property name="blueColor" type="color" value="#ff000000" />
+      <property name="reverse" type="bool" value="false" />
+      <property name="scaleBrightness" type="bool" value="true" />
+    </effect>
+    <effect id="com.alightcreative.effects.gaussianblur" locallyApplied="false">
+      <property name="strength" type="float" value="1.500000" />
+    </effect>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+</scene>
